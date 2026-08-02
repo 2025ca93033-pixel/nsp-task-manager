@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NSP Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📝 NSP Task Manager</h1>
+    <p class="subtitle">Simple Task Tracker — DevOps Assignment</p>
+
+    <div class="input-row">
+      <input type="text" id="taskInput" placeholder="Enter a task..." />
+      <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="stats">
+      <span id="totalCount">Total: 0</span>
+      <span id="doneCount">Done: 0</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

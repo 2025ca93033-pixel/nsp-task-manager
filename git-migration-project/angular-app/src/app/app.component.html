@@ -1,0 +1,28 @@
+<div class="container">
+  <h1>📝 NSP Task Manager</h1>
+  <p class="subtitle">Angular Version — DevOps Assignment</p>
+
+  <div class="input-row">
+    <input
+      type="text"
+      [(ngModel)]="newTaskText"
+      (keydown)="onEnter($event)"
+      placeholder="Enter a task..."
+    />
+    <button (click)="addTask()">Add Task</button>
+  </div>
+
+  <ul>
+    <li *ngFor="let task of tasks" [class.done]="task.done">
+      <span (click)="toggleTask(task)">{{ task.text }}</span>
+      <button class="delete-btn" (click)="deleteTask(task.id)">✕</button>
+    </li>
+  </ul>
+
+  <p *ngIf="tasks.length === 0" class="empty">No tasks yet. Add one above!</p>
+
+  <div class="stats" *ngIf="tasks.length > 0">
+    <span>Total: {{ totalCount }}</span>
+    <span>Done: {{ doneCount }}</span>
+  </div>
+</div>
